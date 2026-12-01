@@ -1,5 +1,5 @@
 {
- "update_offset": 167819840,
+ "update_offset": 167819847,
  "next_id": 183,
  "last_fetch": "2026-12-01T01:41:15Z",
  "seen": [
@@ -2401,9 +2401,9 @@
   },
   "177": {
    "id": 177,
-   "status": "pending",
+   "status": "posted",
    "created": "2026-12-01T01:21:37Z",
-   "updated": "2026-12-01T01:21:37Z",
+   "updated": "2026-12-01T02:30:41Z",
    "source": "ঢাকা পোস্ট",
    "link": "https://www.dhakapost.com/jobs-career/502103",
    "orig_title": "নিয়োগ দেবে হুয়াওয়ে, নারী-পুরুষ উভয়ই আবেদন করুন",
@@ -2425,13 +2425,15 @@
    "tg_msgs": [
     617,
     618
-   ]
+   ],
+   "fb_post_id": "987418104453641_122132939439258652",
+   "fb_photo_id": "122132939415258652"
   },
   "178": {
    "id": 178,
-   "status": "pending",
+   "status": "posted",
    "created": "2026-12-01T01:22:23Z",
-   "updated": "2026-12-01T01:22:23Z",
+   "updated": "2026-12-01T02:30:50Z",
    "source": "প্রথম আলো",
    "link": "https://www.prothomalo.com/entertainment/ott/mh3b3fll5b",
    "orig_title": "‘অ্যাভেঞ্জার্স’ থেকে নতুন সিনেমা–সিরিজ, ডিসেম্বরে কী দেখবেন",
@@ -2452,13 +2454,15 @@
    "tg_msgs": [
     619,
     620
-   ]
+   ],
+   "fb_post_id": "987418104453641_122132939541258652",
+   "fb_photo_id": "122132939517258652"
   },
   "179": {
    "id": 179,
-   "status": "pending",
+   "status": "posted",
    "created": "2026-12-01T01:31:47Z",
-   "updated": "2026-12-01T01:31:47Z",
+   "updated": "2026-12-01T02:31:04Z",
    "source": "ঢাকা পোস্ট",
    "link": "https://www.dhakapost.com/national/502104",
    "orig_title": "ইসির সংলাপে আজ অংশ নিবে এনসিপি",
@@ -2480,13 +2484,15 @@
    "tg_msgs": [
     621,
     622
-   ]
+   ],
+   "fb_post_id": "987418104453641_122132939733258652",
+   "fb_photo_id": "122132939709258652"
   },
   "180": {
    "id": 180,
-   "status": "pending",
+   "status": "posted",
    "created": "2026-12-01T01:32:37Z",
-   "updated": "2026-12-01T01:32:37Z",
+   "updated": "2026-12-01T02:31:27Z",
    "source": "প্রথম আলো",
    "link": "https://www.prothomalo.com/fun/jqdeq06lew",
    "orig_title": "জসিমের আর ‘জাসিম’ হওয়া হলো না",
@@ -2507,13 +2513,15 @@
    "tg_msgs": [
     623,
     624
-   ]
+   ],
+   "fb_post_id": "987418104453641_122132939883258652",
+   "fb_photo_id": "122132939859258652"
   },
   "181": {
    "id": 181,
-   "status": "pending",
+   "status": "posted",
    "created": "2026-12-01T01:42:41Z",
-   "updated": "2026-12-01T01:42:41Z",
+   "updated": "2026-12-01T02:31:35Z",
    "source": "ঢাকা পোস্ট",
    "link": "https://www.dhakapost.com/national/502108",
    "orig_title": "দুদকের দুই কর্মকর্তাকে রড-পাইপ দিয়ে আক্রমণ, কনস্টেবল সাময়িক বরখাস্ত",
@@ -2534,13 +2542,15 @@
    "tg_msgs": [
     625,
     626
-   ]
+   ],
+   "fb_post_id": "987418104453641_122132940015258652",
+   "fb_photo_id": "122132939991258652"
   },
   "182": {
    "id": 182,
-   "status": "pending",
+   "status": "posted",
    "created": "2026-12-01T01:43:35Z",
-   "updated": "2026-12-01T01:43:35Z",
+   "updated": "2026-12-01T02:31:43Z",
    "source": "ঢাকা পোস্ট",
    "link": "https://www.dhakapost.com/law-courts/502107",
    "orig_title": "হাবিবসহ ১১ পুলিশ কর্মকর্তার বিরুদ্ধে আজ দ্বিতীয় দিনের যুক্তিতর্ক",
@@ -2561,7 +2571,9 @@
    "tg_msgs": [
     627,
     628
-   ]
+   ],
+   "fb_post_id": "987418104453641_122132940183258652",
+   "fb_photo_id": "122132940159258652"
   }
  },
  "msg_map": {
