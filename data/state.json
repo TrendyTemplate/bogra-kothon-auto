@@ -1,5 +1,5 @@
 {
- "update_offset": 167819861,
+ "update_offset": 167819873,
  "next_id": 203,
  "last_fetch": "2026-12-03T01:40:48Z",
  "seen": [
@@ -2427,9 +2427,9 @@
   },
   "193": {
    "id": 193,
-   "status": "pending",
+   "status": "posted",
    "created": "2026-12-03T01:01:28Z",
-   "updated": "2026-12-03T01:01:28Z",
+   "updated": "2026-12-03T04:41:45Z",
    "source": "ঢাকা পোস্ট",
    "link": "https://www.dhakapost.com/country/502625",
    "orig_title": "চুয়াডাঙ্গায় ট্রাক্টরের সঙ্গে মোটরসাইকেলের সংঘর্ষে নিহত ১",
@@ -2450,13 +2450,15 @@
    "tg_msgs": [
     692,
     693
-   ]
+   ],
+   "fb_post_id": "987418104453641_122133121575258652",
+   "fb_photo_id": "122133121539258652"
   },
   "194": {
    "id": 194,
-   "status": "pending",
+   "status": "posted",
    "created": "2026-12-03T01:02:12Z",
-   "updated": "2026-12-03T01:02:12Z",
+   "updated": "2026-12-03T04:41:31Z",
    "source": "ঢাকা পোস্ট",
    "link": "https://www.dhakapost.com/country/502627",
    "orig_title": "তেঁতুলিয়ায় ১১ ডিগ্রির ঘরেই ঘুরছে তাপমাত্রা",
@@ -2477,13 +2479,15 @@
    "tg_msgs": [
     694,
     695
-   ]
+   ],
+   "fb_post_id": "987418104453641_122133121455258652",
+   "fb_photo_id": "122133121431258652"
   },
   "195": {
    "id": 195,
-   "status": "pending",
+   "status": "posted",
    "created": "2026-12-03T01:12:38Z",
-   "updated": "2026-12-03T01:12:38Z",
+   "updated": "2026-12-03T04:41:16Z",
    "source": "ঢাকা পোস্ট",
    "link": "https://www.dhakapost.com/jobs-career/502628",
    "orig_title": "আইপিডিসি ফাইন্যান্সে চাকরি পেতে দ্রুত আবেদন করুন",
@@ -2505,13 +2509,15 @@
    "tg_msgs": [
     696,
     697
-   ]
+   ],
+   "fb_post_id": "987418104453641_122133121245258652",
+   "fb_photo_id": "122133121221258652"
   },
   "196": {
    "id": 196,
-   "status": "pending",
+   "status": "posted",
    "created": "2026-12-03T01:13:26Z",
-   "updated": "2026-12-03T01:13:26Z",
+   "updated": "2026-12-03T04:41:00Z",
    "source": "প্রথম আলো",
    "link": "https://www.prothomalo.com/entertainment/bollywood/8byjml80c1",
    "orig_title": "সাহসী দৃশ্যে সাড়া ফেলেছিলেন, কোথায় হারিয়ে গেলেন প্রিয়াঙ্কা",
@@ -2532,13 +2538,15 @@
    "tg_msgs": [
     698,
     699
-   ]
+   ],
+   "fb_post_id": "987418104453641_122133121143258652",
+   "fb_photo_id": "122133121119258652"
   },
   "197": {
    "id": 197,
-   "status": "pending",
+   "status": "posted",
    "created": "2026-12-03T01:21:25Z",
-   "updated": "2026-12-03T01:21:25Z",
+   "updated": "2026-12-03T04:40:50Z",
    "source": "প্রথম আলো",
    "link": "https://www.bigganchinta.com/physics/a11cgrgjzl",
    "orig_title": "বাংলাদেশের উত্তরবঙ্গে বেশি শীত পড়ে কেন",
@@ -2559,13 +2567,15 @@
    "tg_msgs": [
     700,
     701
-   ]
+   ],
+   "fb_post_id": "987418104453641_122133120975258652",
+   "fb_photo_id": "122133120951258652"
   },
   "198": {
    "id": 198,
-   "status": "pending",
+   "status": "posted",
    "created": "2026-12-03T01:24:34Z",
-   "updated": "2026-12-03T01:24:34Z",
+   "updated": "2026-12-03T04:40:38Z",
    "source": "প্রথম আলো",
    "link": "https://www.kishoralo.com/feature/ynwml90rtc",
    "orig_title": "ওয়ারেন বাফেটের প্রায় ১৬০ বিলিয়ন ডলার সম্পদের এখন কী হবে",
@@ -2586,13 +2596,15 @@
    "tg_msgs": [
     702,
     703
-   ]
+   ],
+   "fb_post_id": "987418104453641_122133120885258652",
+   "fb_photo_id": "122133120861258652"
   },
   "199": {
    "id": 199,
-   "status": "pending",
+   "status": "posted",
    "created": "2026-12-03T01:31:40Z",
-   "updated": "2026-12-03T01:31:40Z",
+   "updated": "2026-12-03T04:40:12Z",
    "source": "বিবিসি বাংলা",
    "link": "https://www.bbc.com/bengali/articles/cklyw90lp4qeo?at_medium=RSS&at_campaign=rss",
    "orig_title": "এআই দিয়ে যেভাবে নারীদের নগ্ন ছবি বানাতে শেখাচ্ছে বেনামী গোষ্ঠী",
@@ -2614,13 +2626,15 @@
    "tg_msgs": [
     704,
     705
-   ]
+   ],
+   "fb_post_id": "987418104453641_122133120723258652",
+   "fb_photo_id": "122133120699258652"
   },
   "200": {
    "id": 200,
-   "status": "pending",
+   "status": "posted",
    "created": "2026-12-03T01:32:36Z",
-   "updated": "2026-12-03T01:32:36Z",
+   "updated": "2026-12-03T04:40:02Z",
    "source": "ঢাকা পোস্ট",
    "link": "https://www.dhakapost.com/economy/502629",
    "orig_title": "ও ও এ-লেভেলের কৃতী শিক্ষার্থীদের সম্মাননা দিলো আইইউবি",
@@ -2641,13 +2655,15 @@
    "tg_msgs": [
     706,
     707
-   ]
+   ],
+   "fb_post_id": "987418104453641_122133120549258652",
+   "fb_photo_id": "122133120525258652"
   },
   "201": {
    "id": 201,
-   "status": "pending",
+   "status": "posted",
    "created": "2026-12-03T01:41:41Z",
-   "updated": "2026-12-03T01:41:41Z",
+   "updated": "2026-12-03T04:39:52Z",
    "source": "ঢাকা পোস্ট",
    "link": "https://www.dhakapost.com/politics/502631",
    "orig_title": "আমির হামজার বক্তব্যের আইনি পর্যালোচনা ও রাজনৈতিক জবাবদিহি জরুরি",
@@ -2669,13 +2685,15 @@
    "tg_msgs": [
     708,
     709
-   ]
+   ],
+   "fb_post_id": "987418104453641_122133120417258652",
+   "fb_photo_id": "122133120393258652"
   },
   "202": {
    "id": 202,
-   "status": "pending",
+   "status": "posted",
    "created": "2026-12-03T01:42:35Z",
-   "updated": "2026-12-03T01:42:35Z",
+   "updated": "2026-12-03T04:39:41Z",
    "source": "ঢাকা পোস্ট",
    "link": "https://www.dhakapost.com/jobs-career/502632",
    "orig_title": "এসএসসি পাসে ৮ জেলায় আকিজ গ্রুপে চাকরি, পাবেন আবাসন সুবিধা",
@@ -2696,7 +2714,9 @@
    "tg_msgs": [
     710,
     711
-   ]
+   ],
+   "fb_post_id": "987418104453641_122133120309258652",
+   "fb_photo_id": "122133120285258652"
   }
  },
  "msg_map": {
