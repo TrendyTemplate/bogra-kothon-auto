@@ -1,5 +1,5 @@
 {
- "update_offset": 167819873,
+ "update_offset": 167819876,
  "next_id": 233,
  "last_fetch": "2026-12-06T01:40:37Z",
  "seen": [
@@ -2636,9 +2636,9 @@
   },
   "230": {
    "id": 230,
-   "status": "pending",
+   "status": "posted",
    "created": "2026-12-06T01:31:43Z",
-   "updated": "2026-12-06T01:31:43Z",
+   "updated": "2026-12-06T04:38:14Z",
    "source": "ঢাকা পোস্ট",
    "link": "https://www.dhakapost.com/country/503287",
    "orig_title": "পঞ্চগড়ে তিন দিন ধরে ১২ ডিগ্রির ঘরে তাপমাত্রা",
@@ -2660,13 +2660,15 @@
    "tg_msgs": [
     806,
     807
-   ]
+   ],
+   "fb_post_id": "987418104453641_122133347487258652",
+   "fb_photo_id": "122133347463258652"
   },
   "231": {
    "id": 231,
-   "status": "pending",
+   "status": "posted",
    "created": "2026-12-06T01:40:54Z",
-   "updated": "2026-12-06T01:40:54Z",
+   "updated": "2026-12-06T04:38:05Z",
    "source": "প্রথম আলো",
    "link": "https://www.bigganchinta.com/biology/rte84ssbyn",
    "orig_title": "স্বাস্থ্যঝুঁকি জেনেও স্ট্রিট ফুড খান বাকৃবির ৯৫ শতাংশের বেশি শিক্ষার্থী",
@@ -2687,13 +2689,15 @@
    "tg_msgs": [
     808,
     809
-   ]
+   ],
+   "fb_post_id": "987418104453641_122133347349258652",
+   "fb_photo_id": "122133347325258652"
   },
   "232": {
    "id": 232,
-   "status": "pending",
+   "status": "posted",
    "created": "2026-12-06T01:41:18Z",
-   "updated": "2026-12-06T01:41:18Z",
+   "updated": "2026-12-06T04:37:56Z",
    "source": "প্রথম আলো",
    "link": "https://www.prothomalo.com/world/usa/3lp7dj1n4g",
    "orig_title": "এনভিডিয়া-কাণ্ডে বড় বিপদে পড়তে পারেন ডোনাল্ড ট্রাম্প",
@@ -2715,7 +2719,9 @@
    "tg_msgs": [
     810,
     811
-   ]
+   ],
+   "fb_post_id": "987418104453641_122133347241258652",
+   "fb_photo_id": "122133347217258652"
   }
  },
  "msg_map": {
