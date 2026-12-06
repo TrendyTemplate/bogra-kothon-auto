@@ -1,5 +1,5 @@
 {
- "update_offset": 167819876,
+ "update_offset": 167819885,
  "next_id": 233,
  "last_fetch": "2026-12-06T01:40:37Z",
  "seen": [
@@ -2457,9 +2457,9 @@
   },
   "223": {
    "id": 223,
-   "status": "pending",
+   "status": "posted",
    "created": "2026-12-06T01:00:19Z",
-   "updated": "2026-12-06T01:00:19Z",
+   "updated": "2026-12-06T04:40:25Z",
    "source": "প্রথম আলো",
    "link": "https://www.prothomalo.com/world/usa/6quhevxptj",
    "orig_title": "যুক্তরাষ্ট্রে ফায়ারিং স্কোয়াডে কার্যকর হলো নিদাল হাসানের মৃত্যুদণ্ড",
@@ -2481,13 +2481,15 @@
    "tg_msgs": [
     792,
     793
-   ]
+   ],
+   "fb_post_id": "987418104453641_122133348615258652",
+   "fb_photo_id": "122133348591258652"
   },
   "224": {
    "id": 224,
-   "status": "pending",
+   "status": "posted",
    "created": "2026-12-06T01:00:35Z",
-   "updated": "2026-12-06T01:00:35Z",
+   "updated": "2026-12-06T04:40:17Z",
    "source": "প্রথম আলো",
    "link": "https://www.prothomalo.com/world/europe/61nj3i3bke",
    "orig_title": "ইসরায়েলে অস্ত্র রপ্তানি বন্ধ করবে সার্বিয়ার নতুন সরকার: ছাত্র আন্দোলন",
@@ -2508,13 +2510,15 @@
    "tg_msgs": [
     794,
     795
-   ]
+   ],
+   "fb_post_id": "987418104453641_122133348411258652",
+   "fb_photo_id": "122133348381258652"
   },
   "225": {
    "id": 225,
-   "status": "pending",
+   "status": "posted",
    "created": "2026-12-06T01:10:43Z",
-   "updated": "2026-12-06T01:10:43Z",
+   "updated": "2026-12-06T04:40:09Z",
    "source": "প্রথম আলো",
    "link": "https://www.prothomalo.com/sports/football/x4xx2gpl55",
    "orig_title": "বার্সার বড় জয়ে রাফিনিয়ার ১০০তম গোল",
@@ -2531,13 +2535,15 @@
    "tg_msgs": [
     796,
     797
-   ]
+   ],
+   "fb_post_id": "987418104453641_122133348261258652",
+   "fb_photo_id": "122133348237258652"
   },
   "226": {
    "id": 226,
-   "status": "pending",
+   "status": "posted",
    "created": "2026-12-06T01:12:01Z",
-   "updated": "2026-12-06T01:12:01Z",
+   "updated": "2026-12-06T04:39:59Z",
    "source": "ঢাকা পোস্ট",
    "link": "https://www.dhakapost.com/international/503285",
    "orig_title": "ভারতের সেনাপ্রধানের অফিসে আবারও ফিরল পাকিস্তানের আত্মসমর্পণের ছবি",
@@ -2554,13 +2560,15 @@
    "tg_msgs": [
     798,
     799
-   ]
+   ],
+   "fb_post_id": "987418104453641_122133348129258652",
+   "fb_photo_id": "122133348105258652"
   },
   "227": {
    "id": 227,
-   "status": "pending",
+   "status": "posted",
    "created": "2026-12-06T01:20:50Z",
-   "updated": "2026-12-06T01:20:50Z",
+   "updated": "2026-12-06T04:39:30Z",
    "source": "প্রথম আলো",
    "link": "https://www.kishoralo.com/feature/c4udjncy9p",
    "orig_title": "কোর্তি মাছ কি ইলিশের ছোট সংস্করণ",
@@ -2577,13 +2585,15 @@
    "tg_msgs": [
     800,
     801
-   ]
+   ],
+   "fb_post_id": "987418104453641_122133347937258652",
+   "fb_photo_id": "122133347913258652"
   },
   "228": {
    "id": 228,
-   "status": "pending",
+   "status": "posted",
    "created": "2026-12-06T01:21:32Z",
-   "updated": "2026-12-06T01:21:32Z",
+   "updated": "2026-12-06T04:39:19Z",
    "source": "প্রথম আলো",
    "link": "https://www.prothomalo.com/entertainment/ott/45e3t2j9zs",
    "orig_title": "বিতর্ক, চড় থেকে হাতাহাতি, কী ঘটল ‘বিগ বস’–এর ঘরে",
@@ -2604,13 +2614,15 @@
    "tg_msgs": [
     802,
     803
-   ]
+   ],
+   "fb_post_id": "987418104453641_122133347811258652",
+   "fb_photo_id": "122133347787258652"
   },
   "229": {
    "id": 229,
-   "status": "pending",
+   "status": "posted",
    "created": "2026-12-06T01:31:10Z",
-   "updated": "2026-12-06T01:31:10Z",
+   "updated": "2026-12-06T04:39:11Z",
    "source": "ঢাকা পোস্ট",
    "link": "https://www.dhakapost.com/sports/503288",
    "orig_title": "বার্সেলোনার বড় জয়ে রাফিনিয়ার গোলের সেঞ্চুরি",
@@ -2632,7 +2644,9 @@
    "tg_msgs": [
     804,
     805
-   ]
+   ],
+   "fb_post_id": "987418104453641_122133347697258652",
+   "fb_photo_id": "122133347673258652"
   },
   "230": {
    "id": 230,
