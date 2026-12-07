@@ -1,5 +1,5 @@
 {
- "update_offset": 167819885,
+ "update_offset": 167819897,
  "next_id": 243,
  "last_fetch": "2026-12-07T01:51:18Z",
  "seen": [
@@ -2373,9 +2373,9 @@
   },
   "233": {
    "id": 233,
-   "status": "pending",
+   "status": "posted",
    "created": "2026-12-07T01:04:11Z",
-   "updated": "2026-12-07T01:04:11Z",
+   "updated": "2026-12-07T08:13:20Z",
    "source": "ঢাকা পোস্ট",
    "link": "https://www.dhakapost.com/international/503525",
    "orig_title": "মেজর নিদাল হাসানের মৃত্যুদণ্ড, যেভাবে গুলি ও চেয়ারে বাঁধা হয়েছিল তাকে",
@@ -2396,13 +2396,15 @@
    "tg_msgs": [
     834,
     835
-   ]
+   ],
+   "fb_post_id": "987418104453641_122133444879258652",
+   "fb_photo_id": "122133444855258652"
   },
   "234": {
    "id": 234,
-   "status": "pending",
+   "status": "posted",
    "created": "2026-12-07T01:12:27Z",
-   "updated": "2026-12-07T01:12:27Z",
+   "updated": "2026-12-07T08:13:30Z",
    "source": "প্রথম আলো",
    "link": "https://www.prothomalo.com/bangladesh/qj3sl84vxn",
    "orig_title": "একজন স্কুলশিক্ষককে বাঁচাতে এগিয়ে আসুন",
@@ -2423,13 +2425,15 @@
    "tg_msgs": [
     838,
     839
-   ]
+   ],
+   "fb_post_id": "987418104453641_122133444969258652",
+   "fb_photo_id": "122133444945258652"
   },
   "235": {
    "id": 235,
-   "status": "pending",
+   "status": "posted",
    "created": "2026-12-07T01:14:28Z",
-   "updated": "2026-12-07T01:14:28Z",
+   "updated": "2026-12-07T08:13:53Z",
    "source": "ঢাকা পোস্ট",
    "link": "https://www.dhakapost.com/international/503526",
    "orig_title": "শেষ খাবার খাননি মেজর নিদাল হাসান, ইমামের সাথেও দেখা করেননি",
@@ -2451,13 +2455,15 @@
    "tg_msgs": [
     840,
     841
-   ]
+   ],
+   "fb_post_id": "987418104453641_122133445197258652",
+   "fb_photo_id": "122133445125258652"
   },
   "236": {
    "id": 236,
-   "status": "pending",
+   "status": "posted",
    "created": "2026-12-07T01:21:28Z",
-   "updated": "2026-12-07T01:21:28Z",
+   "updated": "2026-12-07T08:14:04Z",
    "source": "প্রথম আলো",
    "link": "https://www.kishoralo.com/feature/t1c1ibd1it",
    "orig_title": "২০২৬ সালের সবচেয়ে কমন ১০ পাসওয়ার্ড",
@@ -2479,13 +2485,15 @@
    "tg_msgs": [
     842,
     843
-   ]
+   ],
+   "fb_post_id": "987418104453641_122133445305258652",
+   "fb_photo_id": "122133445281258652"
   },
   "237": {
    "id": 237,
-   "status": "pending",
+   "status": "posted",
    "created": "2026-12-07T01:24:55Z",
-   "updated": "2026-12-07T01:24:55Z",
+   "updated": "2026-12-07T08:14:19Z",
    "source": "প্রথম আলো",
    "link": "https://www.prothomalo.com/entertainment/ott/he4fjyfeum",
    "orig_title": "দুই শ বছরের পুরোনো প্রেমের গল্প কেন বারবার ফিরে আসে পর্দায়",
@@ -2507,13 +2515,15 @@
    "tg_msgs": [
     844,
     845
-   ]
+   ],
+   "fb_post_id": "987418104453641_122133445413258652",
+   "fb_photo_id": "122133445389258652"
   },
   "238": {
    "id": 238,
-   "status": "pending",
+   "status": "posted",
    "created": "2026-12-07T01:33:01Z",
-   "updated": "2026-12-07T01:33:01Z",
+   "updated": "2026-12-07T08:14:47Z",
    "source": "ঢাকা পোস্ট",
    "link": "https://www.dhakapost.com/law-courts/503528",
    "orig_title": "হাসানাত আবদুল্লাহসহ চারজনের মানবতাবিরোধী অপরাধ মামলায় যুক্তিতর্ক আজ",
@@ -2534,13 +2544,15 @@
    "tg_msgs": [
     846,
     847
-   ]
+   ],
+   "fb_post_id": "987418104453641_122133445653258652",
+   "fb_photo_id": "122133445629258652"
   },
   "239": {
    "id": 239,
-   "status": "pending",
+   "status": "posted",
    "created": "2026-12-07T01:35:16Z",
-   "updated": "2026-12-07T01:35:16Z",
+   "updated": "2026-12-07T08:18:43Z",
    "source": "ঢাকা পোস্ট",
    "link": "https://www.dhakapost.com/education/503527",
    "orig_title": "ঢাকার বাইরে সরকারি স্কুলে ভর্তি পরীক্ষা ১৭ থেকে ২৬ ডিসেম্বরের মধ্যে",
@@ -2561,13 +2573,15 @@
    "tg_msgs": [
     848,
     849
-   ]
+   ],
+   "fb_post_id": "987418104453641_122133446697258652",
+   "fb_photo_id": "122133446667258652"
   },
   "240": {
    "id": 240,
-   "status": "pending",
+   "status": "posted",
    "created": "2026-12-07T01:43:42Z",
-   "updated": "2026-12-07T01:43:42Z",
+   "updated": "2026-12-07T08:16:10Z",
    "source": "ঢাকা পোস্ট",
    "link": "https://www.dhakapost.com/national/503530",
    "orig_title": "সীতাকুণ্ডে একদিনে সড়ক-রেল দুর্ঘটনায় নিহত ৩, আহত ১",
@@ -2588,13 +2602,15 @@
    "tg_msgs": [
     850,
     851
-   ]
+   ],
+   "fb_post_id": "987418104453641_122133446001258652",
+   "fb_photo_id": "122133445977258652"
   },
   "241": {
    "id": 241,
-   "status": "pending",
+   "status": "posted",
    "created": "2026-12-07T01:46:31Z",
-   "updated": "2026-12-07T01:46:31Z",
+   "updated": "2026-12-07T08:16:20Z",
    "source": "ঢাকা পোস্ট",
    "link": "https://www.dhakapost.com/national/503531",
    "orig_title": "পররাষ্ট্রসচিবের সঙ্গে ‘আগা খান ডেভেলপমেন্ট’ প্রতিনিধির সাক্ষাৎ",
@@ -2611,13 +2627,15 @@
    "tg_msgs": [
     852,
     853
-   ]
+   ],
+   "fb_post_id": "987418104453641_122133446121258652",
+   "fb_photo_id": "122133446097258652"
   },
   "242": {
    "id": 242,
-   "status": "pending",
+   "status": "posted",
    "created": "2026-12-07T01:53:36Z",
-   "updated": "2026-12-07T01:53:36Z",
+   "updated": "2026-12-07T08:16:34Z",
    "source": "বিবিসি বাংলা",
    "link": "https://www.bbc.com/bengali/articles/crk53rg26y4o?at_medium=RSS&at_campaign=rss",
    "orig_title": "সম্রাট শাহজাহান কীভাবে তাজমহল তৈরি করেছিলেন?",
@@ -2638,7 +2656,9 @@
    "tg_msgs": [
     854,
     855
-   ]
+   ],
+   "fb_post_id": "987418104453641_122133446289258652",
+   "fb_photo_id": "122133446265258652"
   }
  },
  "msg_map": {
