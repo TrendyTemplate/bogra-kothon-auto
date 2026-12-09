@@ -1,5 +1,5 @@
 {
- "update_offset": 167819901,
+ "update_offset": 167819918,
  "next_id": 263,
  "last_fetch": "2026-12-09T02:01:45Z",
  "seen": [
@@ -2781,9 +2781,9 @@
   },
   "253": {
    "id": 253,
-   "status": "pending",
+   "status": "posted",
    "created": "2026-12-09T01:01:21Z",
-   "updated": "2026-12-09T01:01:21Z",
+   "updated": "2026-12-09T08:12:37Z",
    "source": "ঢাকা পোস্ট",
    "link": "https://www.dhakapost.com/campus/504029",
    "orig_title": "বেরোবিতে শহীদ আবু সাঈদের গ্রাফিতি মুছে দেওয়ার চেষ্টা দুর্বৃত্তদের",
@@ -2805,13 +2805,15 @@
    "tg_msgs": [
     911,
     912
-   ]
+   ],
+   "fb_post_id": "987418104453641_122133612375258652",
+   "fb_photo_id": "122133612351258652"
   },
   "254": {
    "id": 254,
-   "status": "pending",
+   "status": "posted",
    "created": "2026-12-09T01:02:15Z",
-   "updated": "2026-12-09T01:02:15Z",
+   "updated": "2026-12-09T08:12:13Z",
    "source": "প্রথম আলো",
    "link": "https://www.prothomalo.com/sports/football/pzb8u4sr3g",
    "orig_title": "রাফিনিয়ার গোলে ম্যানচেস্টার সিটিকে হারিয়ে শীর্ষে বার্সেলোনা",
@@ -2833,13 +2835,15 @@
    "tg_msgs": [
     913,
     914
-   ]
+   ],
+   "fb_post_id": "987418104453641_122133612123258652",
+   "fb_photo_id": "122133612093258652"
   },
   "255": {
    "id": 255,
-   "status": "pending",
+   "status": "posted",
    "created": "2026-12-09T01:11:35Z",
-   "updated": "2026-12-09T01:11:35Z",
+   "updated": "2026-12-09T08:12:01Z",
    "source": "প্রথম আলো",
    "link": "https://www.kishoralo.com/feature/drarpyarim",
    "orig_title": "কমেন্টে দাম জিজ্ঞাসা করলেই কেন কিছু বিক্রেতা বলেন, ‘ইনবক্সে আসেন’",
@@ -2860,13 +2864,15 @@
    "tg_msgs": [
     915,
     916
-   ]
+   ],
+   "fb_post_id": "987418104453641_122133612027258652",
+   "fb_photo_id": "122133612003258652"
   },
   "256": {
    "id": 256,
-   "status": "pending",
+   "status": "posted",
    "created": "2026-12-09T01:13:01Z",
-   "updated": "2026-12-09T01:13:01Z",
+   "updated": "2026-12-09T08:11:50Z",
    "source": "প্রথম আলো",
    "link": "https://www.prothomalo.com/entertainment/song/v927xagqc4",
    "orig_title": "বিজয়ের মাসে দেশজুড়ে সংগীতোৎসব",
@@ -2887,7 +2893,9 @@
    "tg_msgs": [
     917,
     918
-   ]
+   ],
+   "fb_post_id": "987418104453641_122133611865258652",
+   "fb_photo_id": "122133611841258652"
   },
   "257": {
    "id": 257,
@@ -2918,9 +2926,9 @@
   },
   "258": {
    "id": 258,
-   "status": "pending",
+   "status": "posted",
    "created": "2026-12-09T01:22:47Z",
-   "updated": "2026-12-09T01:22:47Z",
+   "updated": "2026-12-09T08:11:33Z",
    "source": "প্রথম আলো",
    "link": "https://www.bigganchinta.com/biology/310olqlw4w",
    "orig_title": "প্রাণীরা কি সময় মেনে চলে, আর যদি চলে, তবে কীভাবে",
@@ -2941,13 +2949,15 @@
    "tg_msgs": [
     921,
     922
-   ]
+   ],
+   "fb_post_id": "987418104453641_122133611667258652",
+   "fb_photo_id": "122133611631258652"
   },
   "259": {
    "id": 259,
-   "status": "pending",
+   "status": "posted",
    "created": "2026-12-09T01:33:49Z",
-   "updated": "2026-12-09T01:33:49Z",
+   "updated": "2026-12-09T08:11:23Z",
    "source": "বিবিসি বাংলা",
    "link": "https://www.bbc.co.uk/bengali/live/c61wr27vdjlxt?at_medium=RSS&at_campaign=rss",
    "orig_title": "বাংলাদেশ-ভারত সীমান্তে ড্রোন নয়, পরিযায়ী পাখির চলাচল ছিল: ভারতের পররাষ্ট্র মুখপাত্র",
@@ -2969,7 +2979,9 @@
    "tg_msgs": [
     923,
     924
-   ]
+   ],
+   "fb_post_id": "987418104453641_122133611565258652",
+   "fb_photo_id": "122133611505258652"
   },
   "260": {
    "id": 260,
@@ -3000,9 +3012,9 @@
   },
   "261": {
    "id": 261,
-   "status": "pending",
+   "status": "posted",
    "created": "2026-12-09T01:52:29Z",
-   "updated": "2026-12-09T01:52:29Z",
+   "updated": "2026-12-09T08:11:06Z",
    "source": "প্রথম আলো",
    "link": "https://www.prothomalo.com/bangladesh/district/kjyo1x78vc",
    "orig_title": "জিম্মিদের উদ্ধারে জোর তৎপরতা",
@@ -3024,13 +3036,15 @@
    "tg_msgs": [
     927,
     928
-   ]
+   ],
+   "fb_post_id": "987418104453641_122133611415258652",
+   "fb_photo_id": "122133611391258652"
   },
   "262": {
    "id": 262,
-   "status": "pending",
+   "status": "posted",
    "created": "2026-12-09T02:03:09Z",
-   "updated": "2026-12-09T02:03:09Z",
+   "updated": "2026-12-09T08:10:55Z",
    "source": "ঢাকা পোস্ট",
    "link": "https://www.dhakapost.com/national/504034",
    "orig_title": "নীতিসহায়তা ও নারীদের অংশগ্রহণে ঘুরে দাঁড়ানোর চেষ্টায় জাহাজভাঙা শিল্প",
@@ -3052,7 +3066,9 @@
    "tg_msgs": [
     929,
     930
-   ]
+   ],
+   "fb_post_id": "987418104453641_122133611325258652",
+   "fb_photo_id": "122133611301258652"
   }
  },
  "msg_map": {
