@@ -1,5 +1,5 @@
 {
- "update_offset": 167819918,
+ "update_offset": 167819928,
  "next_id": 273,
  "last_fetch": "2026-12-10T01:50:55Z",
  "seen": [
@@ -2593,9 +2593,9 @@
   },
   "263": {
    "id": 263,
-   "status": "pending",
+   "status": "posted",
    "created": "2026-12-10T01:01:25Z",
-   "updated": "2026-12-10T01:01:25Z",
+   "updated": "2026-12-10T06:14:36Z",
    "source": "ঢাকা পোস্ট",
    "link": "https://www.dhakapost.com/economy/504239",
    "orig_title": "জাতীয় ভ্যাট দিবস আজ, নেই দৃশ্যমান কোনো আয়োজন",
@@ -2616,13 +2616,15 @@
    "tg_msgs": [
     952,
     953
-   ]
+   ],
+   "fb_post_id": "987418104453641_122133687597258652",
+   "fb_photo_id": "122133687573258652"
   },
   "264": {
    "id": 264,
-   "status": "pending",
+   "status": "posted",
    "created": "2026-12-10T01:02:31Z",
-   "updated": "2026-12-10T01:02:31Z",
+   "updated": "2026-12-10T06:14:44Z",
    "source": "প্রথম আলো",
    "link": "https://www.prothomalo.com/religion/islam/oq3xh3jabm",
    "orig_title": "সন্তানের যে ৭ আমলের সওয়াব মা-বাবার কবরে পৌঁছায়",
@@ -2643,13 +2645,15 @@
    "tg_msgs": [
     954,
     955
-   ]
+   ],
+   "fb_post_id": "987418104453641_122133687729258652",
+   "fb_photo_id": "122133687705258652"
   },
   "265": {
    "id": 265,
-   "status": "pending",
+   "status": "posted",
    "created": "2026-12-10T01:11:53Z",
-   "updated": "2026-12-10T01:11:53Z",
+   "updated": "2026-12-10T06:14:53Z",
    "source": "ঢাকা পোস্ট",
    "link": "https://www.dhakapost.com/jobs-career/504241",
    "orig_title": "এসবিএসি ব্যাংক ইনভেস্টমেন্টে চাকরি, সপ্তাহে ৫ দিন কাজ",
@@ -2671,13 +2675,15 @@
    "tg_msgs": [
     956,
     957
-   ]
+   ],
+   "fb_post_id": "987418104453641_122133687819258652",
+   "fb_photo_id": "122133687795258652"
   },
   "266": {
    "id": 266,
-   "status": "pending",
+   "status": "posted",
    "created": "2026-12-10T01:21:57Z",
-   "updated": "2026-12-10T01:21:57Z",
+   "updated": "2026-12-10T06:15:02Z",
    "source": "প্রথম আলো",
    "link": "https://www.bigganchinta.com/biology/qlnd22j55i",
    "orig_title": "গুটিবসন্তের ইতিহাসে বাংলাদেশের রহিমা বানুর নাম কেন স্মরণীয়",
@@ -2698,13 +2704,15 @@
    "tg_msgs": [
     958,
     959
-   ]
+   ],
+   "fb_post_id": "987418104453641_122133687939258652",
+   "fb_photo_id": "122133687915258652"
   },
   "267": {
    "id": 267,
-   "status": "pending",
+   "status": "posted",
    "created": "2026-12-10T01:23:18Z",
-   "updated": "2026-12-10T01:23:18Z",
+   "updated": "2026-12-10T06:15:11Z",
    "source": "প্রথম আলো",
    "link": "https://www.kishoralo.com/feature/5xhkclkki9",
    "orig_title": "লইট্টা: হাঁস নয়, সাগরের নরম শিকারি",
@@ -2725,13 +2733,15 @@
    "tg_msgs": [
     960,
     961
-   ]
+   ],
+   "fb_post_id": "987418104453641_122133688041258652",
+   "fb_photo_id": "122133688017258652"
   },
   "268": {
    "id": 268,
-   "status": "pending",
+   "status": "posted",
    "created": "2026-12-10T01:31:53Z",
-   "updated": "2026-12-10T01:31:53Z",
+   "updated": "2026-12-10T06:15:20Z",
    "source": "প্রথম আলো",
    "link": "https://www.prothomalo.com/world/usa/l966py07y1",
    "orig_title": "আইনপ্রণেতা ও শীর্ষ কর্মকর্তাদের শেয়ার কেনায় নিষেধাজ্ঞা দিয়ে বিল পাস যুক্তরাষ্ট্রে",
@@ -2748,13 +2758,15 @@
    "tg_msgs": [
     962,
     963
-   ]
+   ],
+   "fb_post_id": "987418104453641_122133688203258652",
+   "fb_photo_id": "122133688179258652"
   },
   "269": {
    "id": 269,
-   "status": "pending",
+   "status": "posted",
    "created": "2026-12-10T01:34:10Z",
-   "updated": "2026-12-10T01:34:10Z",
+   "updated": "2026-12-10T06:15:29Z",
    "source": "প্রথম আলো",
    "link": "https://www.prothomalo.com/entertainment/nm59pe3fam",
    "orig_title": "সমালোচক পুরস্কারের জন্য আবেদন আহ্বান",
@@ -2775,13 +2787,15 @@
    "tg_msgs": [
     964,
     965
-   ]
+   ],
+   "fb_post_id": "987418104453641_122133688419258652",
+   "fb_photo_id": "122133688383258652"
   },
   "270": {
    "id": 270,
-   "status": "pending",
+   "status": "posted",
    "created": "2026-12-10T01:44:37Z",
-   "updated": "2026-12-10T01:44:37Z",
+   "updated": "2026-12-10T06:15:40Z",
    "source": "প্রথম আলো",
    "link": "https://www.prothomalo.com/entertainment/song/1ajgk08r3o",
    "orig_title": "‘আম্মাজান আম্মাজান’ থেকে ‘প্রেমের সমাধি ভেঙে’, নতুনভাবে ফিরেই লাখ লাখ ভিউভিউ",
@@ -2802,13 +2816,15 @@
    "tg_msgs": [
     966,
     967
-   ]
+   ],
+   "fb_post_id": "987418104453641_122133688521258652",
+   "fb_photo_id": "122133688491258652"
   },
   "271": {
    "id": 271,
-   "status": "pending",
+   "status": "posted",
    "created": "2026-12-10T01:46:07Z",
-   "updated": "2026-12-10T01:46:07Z",
+   "updated": "2026-12-10T06:15:49Z",
    "source": "ঢাকা পোস্ট",
    "link": "https://www.dhakapost.com/probash/504242",
    "orig_title": "কাতারে নাঙ্গলকোট-লালমাই আসনের সংসদ সদস্য মোবাশ্বের আলমকে নাগরিক সংবর্ধনা",
@@ -2830,13 +2846,15 @@
    "tg_msgs": [
     968,
     969
-   ]
+   ],
+   "fb_post_id": "987418104453641_122133688689258652",
+   "fb_photo_id": "122133688665258652"
   },
   "272": {
    "id": 272,
-   "status": "pending",
+   "status": "posted",
    "created": "2026-12-10T01:56:16Z",
-   "updated": "2026-12-10T01:56:16Z",
+   "updated": "2026-12-10T06:15:58Z",
    "source": "ঢাকা পোস্ট",
    "link": "https://www.dhakapost.com/international/504238",
    "orig_title": "ট্রাম্প ও নেতানিয়াহুর ব্যর্থতা থেকে শিক্ষা নিন",
@@ -2857,7 +2875,9 @@
    "tg_msgs": [
     970,
     971
-   ]
+   ],
+   "fb_post_id": "987418104453641_122133688815258652",
+   "fb_photo_id": "122133688791258652"
   }
  },
  "msg_map": {
