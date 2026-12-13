@@ -1,5 +1,5 @@
 {
- "update_offset": 167819928,
+ "update_offset": 167819930,
  "next_id": 303,
  "last_fetch": "2026-12-13T01:51:23Z",
  "seen": [
@@ -3285,9 +3285,9 @@
   },
   "301": {
    "id": 301,
-   "status": "pending",
+   "status": "posted",
    "created": "2026-12-13T01:42:30Z",
-   "updated": "2026-12-13T01:42:30Z",
+   "updated": "2026-12-13T05:14:28Z",
    "source": "প্রথম আলো",
    "link": "https://www.prothomalo.com/world/middle-east/2ln3vwiqq9",
    "orig_title": "আইজেনকটের উপপররাষ্ট্রমন্ত্রী ইরানে জন্ম নেওয়া কে এই নারী",
@@ -3309,13 +3309,15 @@
    "tg_msgs": [
     1059,
     1060
-   ]
+   ],
+   "fb_post_id": "987418104453641_122133905397258652",
+   "fb_photo_id": "122133905373258652"
   },
   "302": {
    "id": 302,
-   "status": "pending",
+   "status": "posted",
    "created": "2026-12-13T01:51:44Z",
-   "updated": "2026-12-13T01:51:44Z",
+   "updated": "2026-12-13T05:14:19Z",
    "source": "ঢাকা পোস্ট",
    "link": "https://www.dhakapost.com/country/504890",
    "orig_title": "সোনারগাঁ হানাদারমুক্ত দিবস আজ",
@@ -3337,7 +3339,9 @@
    "tg_msgs": [
     1061,
     1062
-   ]
+   ],
+   "fb_post_id": "987418104453641_122133905283258652",
+   "fb_photo_id": "122133905259258652"
   }
  },
  "msg_map": {
