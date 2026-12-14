@@ -1,5 +1,5 @@
 {
- "update_offset": 167819930,
+ "update_offset": 167819933,
  "next_id": 313,
  "last_fetch": "2026-12-14T01:51:17Z",
  "seen": [
@@ -3154,7 +3154,7 @@
   },
   "303": {
    "id": 303,
-   "status": "pending",
+   "status": "failed",
    "created": "2026-12-14T01:01:18Z",
    "updated": "2026-12-14T01:01:18Z",
    "source": "ঢাকা পোস্ট",
@@ -3178,7 +3178,8 @@
    "tg_msgs": [
     1075,
     1076
-   ]
+   ],
+   "error": "Facebook পোস্ট ব্যর্থ: An unexpected error has occurred. Please retry your request later. (code 2, sub None)"
   },
   "304": {
    "id": 304,
@@ -3362,7 +3363,7 @@
   },
   "311": {
    "id": 311,
-   "status": "pending",
+   "status": "failed",
    "created": "2026-12-14T01:51:42Z",
    "updated": "2026-12-14T01:51:42Z",
    "source": "ঢাকা পোস্ট",
@@ -3386,11 +3387,12 @@
    "tg_msgs": [
     1091,
     1092
-   ]
+   ],
+   "error": "Facebook পোস্ট ব্যর্থ: An unexpected error has occurred. Please retry your request later. (code 2, sub None)"
   },
   "312": {
    "id": 312,
-   "status": "pending",
+   "status": "failed",
    "created": "2026-12-14T01:52:22Z",
    "updated": "2026-12-14T01:52:22Z",
    "source": "ঢাকা পোস্ট",
@@ -3413,7 +3415,8 @@
    "tg_msgs": [
     1093,
     1094
-   ]
+   ],
+   "error": "Facebook পোস্ট ব্যর্থ: An unexpected error has occurred. Please retry your request later. (code 2, sub None)"
   }
  },
  "msg_map": {
