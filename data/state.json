@@ -1,5 +1,5 @@
 {
- "update_offset": 167819933,
+ "update_offset": 167819935,
  "next_id": 323,
  "last_fetch": "2026-12-15T02:00:47Z",
  "seen": [
@@ -3272,9 +3272,9 @@
   },
   "315": {
    "id": 315,
-   "status": "pending",
+   "status": "posted",
    "created": "2026-12-15T01:11:09Z",
-   "updated": "2026-12-15T01:11:09Z",
+   "updated": "2026-12-15T04:05:21Z",
    "source": "প্রথম আলো",
    "link": "https://www.bigganchinta.com/technology/k4dvb6ekpc",
    "orig_title": "হেলিকপ্টারের পেছনে ছোট পাখা থাকে কেন",
@@ -3291,13 +3291,15 @@
    "tg_msgs": [
     1112,
     1113
-   ]
+   ],
+   "fb_post_id": "987418104453641_122134053957258652",
+   "fb_photo_id": "122134053933258652"
   },
   "316": {
    "id": 316,
-   "status": "pending",
+   "status": "posted",
    "created": "2026-12-15T01:12:38Z",
-   "updated": "2026-12-15T01:12:38Z",
+   "updated": "2026-12-15T04:05:00Z",
    "source": "প্রথম আলো",
    "link": "https://www.kishoralo.com/feature/b65ewiia1n",
    "orig_title": "স্যামন মাছ যেভাবে দীর্ঘ পথ চিনে নদীতে ফিরে আসে",
@@ -3318,7 +3320,9 @@
    "tg_msgs": [
     1114,
     1115
-   ]
+   ],
+   "fb_post_id": "987418104453641_122134053807258652",
+   "fb_photo_id": "122134053783258652"
   },
   "317": {
    "id": 317,
