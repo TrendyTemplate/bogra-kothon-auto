@@ -1,5 +1,5 @@
 {
- "update_offset": 167819935,
+ "update_offset": 167819947,
  "next_id": 383,
  "last_fetch": "2026-12-21T01:41:06Z",
  "seen": [
@@ -3668,9 +3668,9 @@
   },
   "373": {
    "id": 373,
-   "status": "pending",
+   "status": "posted",
    "created": "2026-12-21T01:01:01Z",
-   "updated": "2026-12-21T01:01:01Z",
+   "updated": "2026-12-21T07:23:38Z",
    "source": "ঢাকা পোস্ট",
    "link": "https://www.dhakapost.com/national/506789",
    "orig_title": "তেজগাঁও শিল্পাঞ্চলে বিএফডিসির বাসে আগুন",
@@ -3692,13 +3692,15 @@
    "tg_msgs": [
     1291,
     1292
-   ]
+   ],
+   "fb_post_id": "987418104453641_122134500279258652",
+   "fb_photo_id": "122134500255258652"
   },
   "374": {
    "id": 374,
-   "status": "pending",
+   "status": "posted",
    "created": "2026-12-21T01:01:54Z",
-   "updated": "2026-12-21T01:01:54Z",
+   "updated": "2026-12-21T07:23:26Z",
    "source": "ঢাকা পোস্ট",
    "link": "https://www.dhakapost.com/national/506788",
    "orig_title": "ডিবি হেফাজতে অসুস্থ হয়ে ঢামেকে স্বেচ্ছাসেবক লীগ নেতার মৃত্যু",
@@ -3719,13 +3721,15 @@
    "tg_msgs": [
     1293,
     1294
-   ]
+   ],
+   "fb_post_id": "987418104453641_122134500111258652",
+   "fb_photo_id": "122134500087258652"
   },
   "375": {
    "id": 375,
-   "status": "pending",
+   "status": "posted",
    "created": "2026-12-21T01:11:22Z",
-   "updated": "2026-12-21T01:11:22Z",
+   "updated": "2026-12-21T07:23:17Z",
    "source": "ঢাকা পোস্ট",
    "link": "https://www.dhakapost.com/country/506794",
    "orig_title": "ঢাকা-বরিশাল রুটে আজ থেকে চলবে যাত্রীবাহী জাহাজ গ্রিন লাইন",
@@ -3742,13 +3746,15 @@
    "tg_msgs": [
     1295,
     1296
-   ]
+   ],
+   "fb_post_id": "987418104453641_122134499901258652",
+   "fb_photo_id": "122134499877258652"
   },
   "376": {
    "id": 376,
-   "status": "pending",
+   "status": "posted",
    "created": "2026-12-21T01:12:11Z",
-   "updated": "2026-12-21T01:12:11Z",
+   "updated": "2026-12-21T07:23:07Z",
    "source": "ঢাকা পোস্ট",
    "link": "https://www.dhakapost.com/country/506793",
    "orig_title": "নরসিংদীতে শতাধিক নেতা-কর্মী নিয়ে এনসিপিতে যোগ দিলেন সাবেক আ.লীগ নেতা",
@@ -3769,13 +3775,15 @@
    "tg_msgs": [
     1297,
     1298
-   ]
+   ],
+   "fb_post_id": "987418104453641_122134499811258652",
+   "fb_photo_id": "122134499787258652"
   },
   "377": {
    "id": 377,
-   "status": "pending",
+   "status": "posted",
    "created": "2026-12-21T01:22:05Z",
-   "updated": "2026-12-21T01:22:05Z",
+   "updated": "2026-12-21T07:22:58Z",
    "source": "ঢাকা পোস্ট",
    "link": "https://www.dhakapost.com/country/506795",
    "orig_title": "বগুড়ায় বিজয় কনসার্টে শতাধিক মোবাইল চুরি",
@@ -3796,13 +3804,15 @@
    "tg_msgs": [
     1299,
     1300
-   ]
+   ],
+   "fb_post_id": "987418104453641_122134499667258652",
+   "fb_photo_id": "122134499643258652"
   },
   "378": {
    "id": 378,
-   "status": "pending",
+   "status": "posted",
    "created": "2026-12-21T01:22:38Z",
-   "updated": "2026-12-21T01:22:38Z",
+   "updated": "2026-12-21T07:22:48Z",
    "source": "প্রথম আলো",
    "link": "https://www.prothomalo.com/entertainment/tv/8wlzq6ifmo",
    "orig_title": "মেহরীন যেন নওশাবার মতোই",
@@ -3819,13 +3829,15 @@
    "tg_msgs": [
     1301,
     1302
-   ]
+   ],
+   "fb_post_id": "987418104453641_122134499577258652",
+   "fb_photo_id": "122134499553258652"
   },
   "379": {
    "id": 379,
-   "status": "pending",
+   "status": "posted",
    "created": "2026-12-21T01:31:31Z",
-   "updated": "2026-12-21T01:31:31Z",
+   "updated": "2026-12-21T07:22:21Z",
    "source": "ঢাকা পোস্ট",
    "link": "https://www.dhakapost.com/country/506798",
    "orig_title": "হাড়কাঁপানো শীতে কষ্টে দিন কাটছে কুড়িগ্রামের খেটে খাওয়া মানুষের",
@@ -3846,13 +3858,15 @@
    "tg_msgs": [
     1303,
     1304
-   ]
+   ],
+   "fb_post_id": "987418104453641_122134499301258652",
+   "fb_photo_id": "122134499277258652"
   },
   "380": {
    "id": 380,
-   "status": "pending",
+   "status": "posted",
    "created": "2026-12-21T01:35:59Z",
-   "updated": "2026-12-21T01:35:59Z",
+   "updated": "2026-12-21T07:22:11Z",
    "source": "প্রথম আলো",
    "link": "https://www.bigganchinta.com/technology/lpmp8msnkr",
    "orig_title": "সারারাত ফোন চার্জে রাখলে কী ক্ষতি হয়, সমাধানের উপায় কী",
@@ -3873,13 +3887,15 @@
    "tg_msgs": [
     1305,
     1306
-   ]
+   ],
+   "fb_post_id": "987418104453641_122134499181258652",
+   "fb_photo_id": "122134499157258652"
   },
   "381": {
    "id": 381,
-   "status": "pending",
+   "status": "posted",
    "created": "2026-12-21T01:41:44Z",
-   "updated": "2026-12-21T01:41:44Z",
+   "updated": "2026-12-21T07:22:01Z",
    "source": "বিবিসি বাংলা",
    "link": "https://www.bbc.com/bengali/articles/cmjwjj99xqj3o?at_medium=RSS&at_campaign=rss",
    "orig_title": "বর্ষাকাল যেভাবে মুক্তিযুদ্ধের মোড় ঘুরিয়ে দিয়েছিল",
@@ -3900,13 +3916,15 @@
    "tg_msgs": [
     1307,
     1308
-   ]
+   ],
+   "fb_post_id": "987418104453641_122134499079258652",
+   "fb_photo_id": "122134499055258652"
   },
   "382": {
    "id": 382,
-   "status": "pending",
+   "status": "posted",
    "created": "2026-12-21T01:44:07Z",
-   "updated": "2026-12-21T01:44:07Z",
+   "updated": "2026-12-21T07:21:38Z",
    "source": "ঢাকা পোস্ট",
    "link": "https://www.dhakapost.com/probash/506799",
    "orig_title": "দুবাইয়ে বিয়ে ও সামাজিক অনুষ্ঠানে ছবি তুলতে লাগবে পারমিট",
@@ -3927,7 +3945,9 @@
    "tg_msgs": [
     1309,
     1310
-   ]
+   ],
+   "fb_post_id": "987418104453641_122134498953258652",
+   "fb_photo_id": "122134498929258652"
   }
  },
  "msg_map": {
