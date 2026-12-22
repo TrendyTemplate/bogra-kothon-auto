@@ -1,5 +1,5 @@
 {
- "update_offset": 167819947,
+ "update_offset": 167819957,
  "next_id": 393,
  "last_fetch": "2026-12-22T01:51:06Z",
  "seen": [
@@ -3757,9 +3757,9 @@
   },
   "383": {
    "id": 383,
-   "status": "pending",
+   "status": "posted",
    "created": "2026-12-22T01:01:45Z",
-   "updated": "2026-12-22T01:01:45Z",
+   "updated": "2026-12-22T12:19:15Z",
    "source": "ঢাকা পোস্ট",
    "link": "https://www.dhakapost.com/national/507039",
    "orig_title": "কেন্দ্রীয় কারাগারে অসুস্থ হাজতির ঢামেকে মৃত্যু",
@@ -3780,13 +3780,15 @@
    "tg_msgs": [
     1331,
     1332
-   ]
+   ],
+   "fb_post_id": "987418104453641_122134607901258652",
+   "fb_photo_id": "122134607877258652"
   },
   "384": {
    "id": 384,
-   "status": "pending",
+   "status": "posted",
    "created": "2026-12-22T01:05:09Z",
-   "updated": "2026-12-22T01:05:09Z",
+   "updated": "2026-12-22T12:19:07Z",
    "source": "ঢাকা পোস্ট",
    "link": "https://www.dhakapost.com/country/507043",
    "orig_title": "বিজিবির ছবি-ভিডিও ভারতীয় বাহিনীর সোর্সের কাছে পাঠানোর অভিযোগে যুবক আটক",
@@ -3808,13 +3810,15 @@
    "tg_msgs": [
     1333,
     1334
-   ]
+   ],
+   "fb_post_id": "987418104453641_122134607811258652",
+   "fb_photo_id": "122134607787258652"
   },
   "385": {
    "id": 385,
-   "status": "pending",
+   "status": "posted",
    "created": "2026-12-22T01:13:20Z",
-   "updated": "2026-12-22T01:13:20Z",
+   "updated": "2026-12-22T12:18:59Z",
    "source": "ঢাকা পোস্ট",
    "link": "https://www.dhakapost.com/probash/507042",
    "orig_title": "প্রবাসীদের কল্যাণ ও অধিকার নিয়ে দুবাই কনস্যুলেটে আলোচনা সভা",
@@ -3835,13 +3839,15 @@
    "tg_msgs": [
     1335,
     1336
-   ]
+   ],
+   "fb_post_id": "987418104453641_122134607697258652",
+   "fb_photo_id": "122134607673258652"
   },
   "386": {
    "id": 386,
-   "status": "pending",
+   "status": "posted",
    "created": "2026-12-22T01:17:32Z",
-   "updated": "2026-12-22T01:17:32Z",
+   "updated": "2026-12-22T12:18:50Z",
    "source": "ঢাকা পোস্ট",
    "link": "https://www.dhakapost.com/country/507041",
    "orig_title": "ব্রাহ্মণবাড়িয়া সীমান্তে বিজিবির নজরদারি জোরদার, সতর্ক অবস্থানে বিএনপি",
@@ -3863,13 +3869,15 @@
    "tg_msgs": [
     1337,
     1338
-   ]
+   ],
+   "fb_post_id": "987418104453641_122134607577258652",
+   "fb_photo_id": "122134607553258652"
   },
   "387": {
    "id": 387,
-   "status": "pending",
+   "status": "posted",
    "created": "2026-12-22T01:25:07Z",
-   "updated": "2026-12-22T01:25:07Z",
+   "updated": "2026-12-22T12:18:42Z",
    "source": "ঢাকা পোস্ট",
    "link": "https://www.dhakapost.com/country/507044",
    "orig_title": "চুয়াডাঙ্গায় তাপমাত্রা নামল ১১ ডিগ্রিতে, ভোগান্তিতে শ্রমজীবী মানুষ",
@@ -3890,13 +3898,15 @@
    "tg_msgs": [
     1339,
     1340
-   ]
+   ],
+   "fb_post_id": "987418104453641_122134607421258652",
+   "fb_photo_id": "122134607397258652"
   },
   "388": {
    "id": 388,
-   "status": "pending",
+   "status": "posted",
    "created": "2026-12-22T01:33:38Z",
-   "updated": "2026-12-22T01:33:38Z",
+   "updated": "2026-12-22T12:18:34Z",
    "source": "ঢাকা পোস্ট",
    "link": "https://www.dhakapost.com/country/507046",
    "orig_title": "বরিশালে রাতের আঁধারে বিআরডিবি অফিসে আগুন",
@@ -3918,13 +3928,15 @@
    "tg_msgs": [
     1341,
     1342
-   ]
+   ],
+   "fb_post_id": "987418104453641_122134607331258652",
+   "fb_photo_id": "122134607307258652"
   },
   "389": {
    "id": 389,
-   "status": "pending",
+   "status": "posted",
    "created": "2026-12-22T01:35:07Z",
-   "updated": "2026-12-22T01:35:07Z",
+   "updated": "2026-12-22T12:18:24Z",
    "source": "প্রথম আলো",
    "link": "https://www.prothomalo.com/entertainment/song/v2gd682xhx",
    "orig_title": "গানে গানে হাসন রাজার সুর ও দর্শন",
@@ -3945,13 +3957,15 @@
    "tg_msgs": [
     1343,
     1344
-   ]
+   ],
+   "fb_post_id": "987418104453641_122134607145258652",
+   "fb_photo_id": "122134607121258652"
   },
   "390": {
    "id": 390,
-   "status": "pending",
+   "status": "posted",
    "created": "2026-12-22T01:44:51Z",
-   "updated": "2026-12-22T01:44:51Z",
+   "updated": "2026-12-22T12:18:16Z",
    "source": "প্রথম আলো",
    "link": "https://www.kishoralo.com/feature/87khlipdfe",
    "orig_title": "রাস্তা যত চওড়া হয়, যানজট তত বাড়ে কেন",
@@ -3972,13 +3986,15 @@
    "tg_msgs": [
     1345,
     1346
-   ]
+   ],
+   "fb_post_id": "987418104453641_122134607037258652",
+   "fb_photo_id": "122134607013258652"
   },
   "391": {
    "id": 391,
-   "status": "pending",
+   "status": "posted",
    "created": "2026-12-22T01:45:56Z",
-   "updated": "2026-12-22T01:45:56Z",
+   "updated": "2026-12-22T12:18:07Z",
    "source": "প্রথম আলো",
    "link": "https://www.bigganchinta.com/feature/uzopse8ewp",
    "orig_title": "তুলাগাছের আড়ালে দাসত্বের ইতিহাস",
@@ -3999,13 +4015,15 @@
    "tg_msgs": [
     1347,
     1348
-   ]
+   ],
+   "fb_post_id": "987418104453641_122134606905258652",
+   "fb_photo_id": "122134606881258652"
   },
   "392": {
    "id": 392,
-   "status": "pending",
+   "status": "posted",
    "created": "2026-12-22T01:53:28Z",
-   "updated": "2026-12-22T01:53:28Z",
+   "updated": "2026-12-22T12:17:58Z",
    "source": "ঢাকা পোস্ট",
    "link": "https://www.dhakapost.com/country/507047",
    "orig_title": "থানার সামনে ককটেল বিস্ফোরণ, প্রশাসনকে কঠোর হওয়ার আহ্বান এমপি জালালের",
@@ -4026,7 +4044,9 @@
    "tg_msgs": [
     1349,
     1350
-   ]
+   ],
+   "fb_post_id": "987418104453641_122134606809258652",
+   "fb_photo_id": "122134606785258652"
   }
  },
  "msg_map": {
