@@ -1,5 +1,5 @@
 {
- "update_offset": 167819967,
+ "update_offset": 167819976,
  "next_id": 413,
  "last_fetch": "2026-12-24T02:01:05Z",
  "seen": [
@@ -4022,9 +4022,9 @@
   },
   "403": {
    "id": 403,
-   "status": "pending",
+   "status": "posted",
    "created": "2026-12-24T01:03:40Z",
-   "updated": "2026-12-24T01:03:40Z",
+   "updated": "2026-12-24T04:39:39Z",
    "source": "ঢাকা পোস্ট",
    "link": "https://www.dhakapost.com/country/507597",
    "orig_title": "শামীম ওসমানের শ্যালক ও ঘনিষ্ঠ বন্ধু গ্রেপ্তার",
@@ -4045,13 +4045,15 @@
    "tg_msgs": [
     1411,
     1412
-   ]
+   ],
+   "fb_post_id": "987418104453641_122134718649258652",
+   "fb_photo_id": "122134718625258652"
   },
   "404": {
    "id": 404,
-   "status": "pending",
+   "status": "posted",
    "created": "2026-12-24T01:06:58Z",
-   "updated": "2026-12-24T01:06:58Z",
+   "updated": "2026-12-24T04:39:50Z",
    "source": "প্রথম আলো",
    "link": "https://www.prothomalo.com/bangladesh/85iof4t86u",
    "orig_title": "ঢাবির সাত শিক্ষকের বিরুদ্ধে চার্জ গঠন, সাবেক উপাচার্য মাকসুদ কামালকে হাজিরের নির্দেশ",
@@ -4072,13 +4074,15 @@
    "tg_msgs": [
     1413,
     1414
-   ]
+   ],
+   "fb_post_id": "987418104453641_122134718751258652",
+   "fb_photo_id": "122134718727258652"
   },
   "405": {
    "id": 405,
-   "status": "pending",
+   "status": "posted",
    "created": "2026-12-24T01:11:10Z",
-   "updated": "2026-12-24T01:11:10Z",
+   "updated": "2026-12-24T04:40:00Z",
    "source": "প্রথম আলো",
    "link": "https://www.bigganchinta.com/feature/zrnoccso38",
    "orig_title": "লাজ্জারো স্পালানজানি, নিজের শরীরকেই যিনি বানিয়েছিলেন পরীক্ষাগার",
@@ -4100,13 +4104,15 @@
    "tg_msgs": [
     1415,
     1416
-   ]
+   ],
+   "fb_post_id": "987418104453641_122134718877258652",
+   "fb_photo_id": "122134718853258652"
   },
   "406": {
    "id": 406,
-   "status": "pending",
+   "status": "posted",
    "created": "2026-12-24T01:12:00Z",
-   "updated": "2026-12-24T01:12:00Z",
+   "updated": "2026-12-24T04:40:14Z",
    "source": "প্রথম আলো",
    "link": "https://www.kishoralo.com/feature/2o2yge1kpz",
    "orig_title": "শীতে আলসেমি লাগে কেন, দূর করার উপায় কী",
@@ -4127,13 +4133,15 @@
    "tg_msgs": [
     1417,
     1418
-   ]
+   ],
+   "fb_post_id": "987418104453641_122134719087258652",
+   "fb_photo_id": "122134719009258652"
   },
   "407": {
    "id": 407,
-   "status": "pending",
+   "status": "posted",
    "created": "2026-12-24T01:21:22Z",
-   "updated": "2026-12-24T01:21:22Z",
+   "updated": "2026-12-24T04:40:25Z",
    "source": "ঢাকা পোস্ট",
    "link": "https://www.dhakapost.com/jobs-career/507599",
    "orig_title": "প্রিমিয়ার ব্যাংকে নতুন নিয়োগ বিজ্ঞপ্তি প্রকাশ",
@@ -4154,13 +4162,15 @@
    "tg_msgs": [
     1419,
     1420
-   ]
+   ],
+   "fb_post_id": "987418104453641_122134719201258652",
+   "fb_photo_id": "122134719177258652"
   },
   "408": {
    "id": 408,
-   "status": "pending",
+   "status": "posted",
    "created": "2026-12-24T01:22:06Z",
-   "updated": "2026-12-24T01:22:06Z",
+   "updated": "2026-12-24T04:40:34Z",
    "source": "প্রথম আলো",
    "link": "https://www.prothomalo.com/entertainment/dhallywood/5dmn1u6vvo",
    "orig_title": "‘অ্যাভেঞ্জার্স’, ‘ডুন ৩’–এর সঙ্গে নুহাশের সিনেমার টিজার, ঈদেই আসছে ‘মুভিং বাংলাদেশ’",
@@ -4181,13 +4191,15 @@
    "tg_msgs": [
     1421,
     1422
-   ]
+   ],
+   "fb_post_id": "987418104453641_122134719339258652",
+   "fb_photo_id": "122134719315258652"
   },
   "409": {
    "id": 409,
-   "status": "pending",
+   "status": "posted",
    "created": "2026-12-24T01:41:05Z",
-   "updated": "2026-12-24T01:41:05Z",
+   "updated": "2026-12-24T04:40:45Z",
    "source": "ঢাকা পোস্ট",
    "link": "https://www.dhakapost.com/country/507600",
    "orig_title": "ফেনীতে এবার বই নিয়ে কাটল অনিশ্চয়তা, শতভাগ সরবরাহ",
@@ -4209,7 +4221,9 @@
    "tg_msgs": [
     1423,
     1424
-   ]
+   ],
+   "fb_post_id": "987418104453641_122134719471258652",
+   "fb_photo_id": "122134719435258652"
   },
   "410": {
    "id": 410,
@@ -4269,9 +4283,9 @@
   },
   "412": {
    "id": 412,
-   "status": "pending",
+   "status": "posted",
    "created": "2026-12-24T02:02:03Z",
-   "updated": "2026-12-24T02:02:03Z",
+   "updated": "2026-12-24T04:41:12Z",
    "source": "ঢাকা পোস্ট",
    "link": "https://www.dhakapost.com/national/507608",
    "orig_title": "চিটাগাং চেম্বারের বার্ষিক সাধারণ সভা আজ",
@@ -4293,7 +4307,9 @@
    "tg_msgs": [
     1429,
     1430
-   ]
+   ],
+   "fb_post_id": "987418104453641_122134719693258652",
+   "fb_photo_id": "122134719669258652"
   }
  },
  "msg_map": {
