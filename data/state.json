@@ -1,5 +1,5 @@
 {
- "update_offset": 167819980,
+ "update_offset": 167819991,
  "next_id": 463,
  "last_fetch": "2026-12-29T01:41:02Z",
  "seen": [
@@ -4315,9 +4315,9 @@
   },
   "453": {
    "id": 453,
-   "status": "pending",
+   "status": "posted",
    "created": "2026-12-29T01:01:09Z",
-   "updated": "2026-12-29T01:01:09Z",
+   "updated": "2026-12-29T08:01:38Z",
    "source": "ঢাকা পোস্ট",
    "link": "https://www.dhakapost.com/country/508784",
    "orig_title": "সাভারে ডিবি পরিচয়ে চালবোঝাই ট্রাক ডাকাতির ঘটনায় গ্রেপ্তার ৬",
@@ -4339,13 +4339,15 @@
    "tg_msgs": [
     1572,
     1573
-   ]
+   ],
+   "fb_post_id": "987418104453641_122135079753258652",
+   "fb_photo_id": "122135079729258652"
   },
   "454": {
    "id": 454,
-   "status": "pending",
+   "status": "posted",
    "created": "2026-12-29T01:01:51Z",
-   "updated": "2026-12-29T01:01:51Z",
+   "updated": "2026-12-29T08:01:30Z",
    "source": "ঢাকা পোস্ট",
    "link": "https://www.dhakapost.com/country/508778",
    "orig_title": "চুয়াডাঙ্গায় কার্যক্রম নিষিদ্ধ আ. লীগের কার্যালয়ে আগুন",
@@ -4367,13 +4369,15 @@
    "tg_msgs": [
     1574,
     1575
-   ]
+   ],
+   "fb_post_id": "987418104453641_122135079651258652",
+   "fb_photo_id": "122135079627258652"
   },
   "455": {
    "id": 455,
-   "status": "pending",
+   "status": "posted",
    "created": "2026-12-29T01:13:34Z",
-   "updated": "2026-12-29T01:13:34Z",
+   "updated": "2026-12-29T08:01:21Z",
    "source": "ঢাকা পোস্ট",
    "link": "https://www.dhakapost.com/country/508788",
    "orig_title": "বগুড়ায় জাতীয় পার্টির কার্যালয় ভাঙচুর, পরে এনসিপির কার্যালয় ঘোষণা",
@@ -4394,13 +4398,15 @@
    "tg_msgs": [
     1576,
     1577
-   ]
+   ],
+   "fb_post_id": "987418104453641_122135079501258652",
+   "fb_photo_id": "122135079477258652"
   },
   "456": {
    "id": 456,
-   "status": "pending",
+   "status": "posted",
    "created": "2026-12-29T01:15:22Z",
-   "updated": "2026-12-29T01:15:22Z",
+   "updated": "2026-12-29T08:01:12Z",
    "source": "ঢাকা পোস্ট",
    "link": "https://www.dhakapost.com/country/508787",
    "orig_title": "৫ মাসের মাথায় আবারও প্রত্যাহার ওসি মনোয়ার",
@@ -4421,13 +4427,15 @@
    "tg_msgs": [
     1578,
     1579
-   ]
+   ],
+   "fb_post_id": "987418104453641_122135079411258652",
+   "fb_photo_id": "122135079387258652"
   },
   "457": {
    "id": 457,
-   "status": "pending",
+   "status": "posted",
    "created": "2026-12-29T01:22:42Z",
-   "updated": "2026-12-29T01:22:42Z",
+   "updated": "2026-12-29T08:01:03Z",
    "source": "ঢাকা পোস্ট",
    "link": "https://www.dhakapost.com/jobs-career/508789",
    "orig_title": "এইচএসসি পাসেই চাকরি দেবে ব্র্যাক ইউনিভার্সিটি",
@@ -4448,13 +4456,15 @@
    "tg_msgs": [
     1580,
     1581
-   ]
+   ],
+   "fb_post_id": "987418104453641_122135079297258652",
+   "fb_photo_id": "122135079273258652"
   },
   "458": {
    "id": 458,
-   "status": "pending",
+   "status": "posted",
    "created": "2026-12-29T01:23:55Z",
-   "updated": "2026-12-29T01:23:55Z",
+   "updated": "2026-12-29T08:00:54Z",
    "source": "প্রথম আলো",
    "link": "https://www.bigganchinta.com/technology/ajn20sblat",
    "orig_title": "এআই কি মানুষের সংস্কৃতিকে একঘেয়ে করে তুলছে",
@@ -4475,13 +4485,15 @@
    "tg_msgs": [
     1582,
     1583
-   ]
+   ],
+   "fb_post_id": "987418104453641_122135079093258652",
+   "fb_photo_id": "122135079069258652"
   },
   "459": {
    "id": 459,
-   "status": "pending",
+   "status": "posted",
    "created": "2026-12-29T01:31:56Z",
-   "updated": "2026-12-29T01:31:56Z",
+   "updated": "2026-12-29T08:00:47Z",
    "source": "ঢাকা পোস্ট",
    "link": "https://www.dhakapost.com/politics/508791",
    "orig_title": "আওয়ামী লীগ পেলে আগে হাসপাতালে, পরে কারাগারে : হুমাম কাদের চৌধুরী",
@@ -4498,13 +4510,15 @@
    "tg_msgs": [
     1584,
     1585
-   ]
+   ],
+   "fb_post_id": "987418104453641_122135078901258652",
+   "fb_photo_id": "122135078877258652"
   },
   "460": {
    "id": 460,
-   "status": "pending",
+   "status": "posted",
    "created": "2026-12-29T01:32:43Z",
-   "updated": "2026-12-29T01:32:43Z",
+   "updated": "2026-12-29T08:00:39Z",
    "source": "প্রথম আলো",
    "link": "https://www.prothomalo.com/fun/1new2v2swq",
    "orig_title": "ভিক্ষুকের অ্যানালগ ব্যাংকিং",
@@ -4525,13 +4539,15 @@
    "tg_msgs": [
     1586,
     1587
-   ]
+   ],
+   "fb_post_id": "987418104453641_122135078781258652",
+   "fb_photo_id": "122135078751258652"
   },
   "461": {
    "id": 461,
-   "status": "pending",
+   "status": "posted",
    "created": "2026-12-29T01:41:22Z",
-   "updated": "2026-12-29T01:41:22Z",
+   "updated": "2026-12-29T08:00:30Z",
    "source": "প্রথম আলো",
    "link": "https://www.prothomalo.com/entertainment/tv/vn1f5quj8p",
    "orig_title": "ভিউয়ে এগিয়ে কার নাটক",
@@ -4553,13 +4569,15 @@
    "tg_msgs": [
     1588,
     1589
-   ]
+   ],
+   "fb_post_id": "987418104453641_122135078661258652",
+   "fb_photo_id": "122135078637258652"
   },
   "462": {
    "id": 462,
-   "status": "pending",
+   "status": "posted",
    "created": "2026-12-29T01:42:14Z",
-   "updated": "2026-12-29T01:42:14Z",
+   "updated": "2026-12-29T08:00:21Z",
    "source": "প্রথম আলো",
    "link": "https://www.kishoralo.com/feature/ux7k36ijn6",
    "orig_title": "ডিম আগে না মুরগি, বিজ্ঞানীরা জানালেন প্রকৃত উত্তর",
@@ -4580,7 +4598,9 @@
    "tg_msgs": [
     1590,
     1591
-   ]
+   ],
+   "fb_post_id": "987418104453641_122135078553258652",
+   "fb_photo_id": "122135078523258652"
   }
  },
  "msg_map": {
