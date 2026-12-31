@@ -1,7 +1,7 @@
 {
  "update_offset": 167819991,
- "next_id": 486,
- "last_fetch": "2026-12-31T01:32:34Z",
+ "next_id": 488,
+ "last_fetch": "2026-12-31T01:42:44Z",
  "seen": [
   {
    "k": "https://www.dhakapost.com/country/497821",
@@ -3257,6 +3257,16 @@
    "k": "https://www.prothomalo.com/world/middle-east/l2hcluwpba",
    "t": "রিয়াদের বাণিজ্যিক ভবন খালি করার নির্দেশ হুতিদের, লক্ষ্যবস্তু করার হুমকি",
    "ts": "2026-12-31T01:35:20Z"
+  },
+  {
+   "k": "https://www.dhakapost.com/education/509316",
+   "t": "এইচএসসি সাপ্লিমেন্টারি পরীক্ষার ফল প্রকাশ আজ, দেখবেন যেভাবে",
+   "ts": "2026-12-31T01:47:09Z"
+  },
+  {
+   "k": "https://www.kishoralo.com/feature/evuk7ilgmd",
+   "t": "ইতিহাসের সবচেয়ে আলোচিত ৪ গুপ্তধন, যার খোঁজ আজও অজানা",
+   "ts": "2026-12-31T01:47:41Z"
   }
  ],
  "drafts": {
@@ -4801,6 +4811,56 @@
     1658,
     1659
    ]
+  },
+  "486": {
+   "id": 486,
+   "status": "pending",
+   "created": "2026-12-31T01:47:09Z",
+   "updated": "2026-12-31T01:47:09Z",
+   "source": "ঢাকা পোস্ট",
+   "link": "https://www.dhakapost.com/education/509316",
+   "orig_title": "এইচএসসি সাপ্লিমেন্টারি পরীক্ষার ফল প্রকাশ আজ, দেখবেন যেভাবে",
+   "headline": "এইচএসসি সাপ্লিমেন্টারি পরীক্ষার ফল প্রকাশ আজ",
+   "category": "শিক্ষা",
+   "body": "এইচএসসি ও সমমানের সাপ্লিমেন্টারি পরীক্ষা-২০২৬-এর ফল আজ বৃহস্পতিবার প্রকাশ করা হচ্ছে। দুপুর সাড়ে ১২টায় অনলাইনে ও শিক্ষাপ্রতিষ্ঠানে একযোগে এ ফল প্রকাশ করা হবে। রাজধানীর সেগুনবাগিচায় আন্তর্জাতিক মাতৃভাষা ইনস্টিটিউট মিলনায়তনে আয়োজিত অনুষ্ঠানে শিক্ষামন্ত্রী ড. আ ন ম এহছানুল হক মিলন, শিক্ষা উপদেষ্টা মাহদী আমিন এবং মাধ্যমিক ও উচ্চশিক্ষা বিভাগের সিনিয়র সচিব আবদুল খালেক উপস্থিত থাকবেন।\n\nশিক্ষার্থীরা সংশ্লিষ্ট পোর্টাল ও নিজ নিজ শিক্ষাপ্রতিষ্ঠান থেকে ফলাফল সংগ্রহ করতে পারবেন। শিক্ষাপ্রতিষ্ঠানগুলো তাদের নিজস্ব পরিচিতি নম্বর ব্যবহার করে পুরো প্রতিষ্ঠানের ফলাফলের তালিকা নামিয়ে নিতে পারবে। এ ছাড়া মুঠোফোনে নির্দিষ্ট নিয়ম অনুযায়ী খুদে বার্তা পাঠিয়েও ফলাফল জানা যাবে। তবে বোর্ড বা মন্ত্রণালয় থেকে সরাসরি ফল দেওয়া হবে না।\n\nচলতি বছর প্রথমবারের মতো এক বা দুই বিষয়ে অকৃতকার্য পরীক্ষার্থীদের একই বছরে সাপ্লিমেন্টারি পরীক্ষার সুযোগ দেওয়া হয়। গত ১ ডিসেম্বর পরীক্ষা শুরু হয়ে ১৫ ডিসেম্বর শেষ হয়। আন্তশিক্ষা বোর্ড সমন্বয় কমিটি জানিয়েছে, দেশের ১১টি শিক্ষা বোর্ডের অধীনে ৬২৮টি কেন্দ্রে মোট ৩ লাখ ৬১ হাজার ৯৫২ জন পরীক্ষার্থী এ পরীক্ষায় অংশ নেন।",
+   "intro": "এইচএসসি ও সমমানের সাপ্লিমেন্টারি পরীক্ষার ফল আজ প্রকাশ করা হচ্ছে। দেশের ১১টি শিক্ষা বোর্ডের ফলাফল কখন ও কীভাবে জানা যাবে, বিস্তারিত জানতে চোখ রাখুন প্রথম কমেন্টে।",
+   "hashtags": [
+    "#HSCExam",
+    "#HSCResult",
+    "#EducationNews",
+    "#BangladeshNews",
+    "#BoardExam"
+   ],
+   "image_url": "https://assets.dhakapost.com/og-image/media/imgAll/BG/2026December/hsc-20261231073402.jpg?cid=509316",
+   "caption": "এইচএসসি ও সমমানের সাপ্লিমেন্টারি পরীক্ষার ফল আজ প্রকাশ করা হচ্ছে। দেশের ১১টি শিক্ষা বোর্ডের ফলাফল কখন ও কীভাবে জানা যাবে, বিস্তারিত জানতে চোখ রাখুন প্রথম কমেন্টে।\n\n📅 বৃহস্পতিবার, ৩১ ডিসেম্বর ২০২৬\n\nবিস্তারিত নিউজ কমেন্টে 👇\n\n#HSCExam #HSCResult #EducationNews #BangladeshNews #BoardExam #BograKothon #Bogura",
+   "photo_file_id": "AgACAgUAAxkDAAIGfGs1tCDQ7b7GTKCea7gVAZ__xdRoAAJ-FWsbV_axVS5wR1pMST02AQADAgADeQADPQQ",
+   "tg_msgs": [
+    1660,
+    1661
+   ]
+  },
+  "487": {
+   "id": 487,
+   "status": "pending",
+   "created": "2026-12-31T01:47:41Z",
+   "updated": "2026-12-31T01:47:41Z",
+   "source": "প্রথম আলো",
+   "link": "https://www.kishoralo.com/feature/evuk7ilgmd",
+   "orig_title": "ইতিহাসের সবচেয়ে আলোচিত ৪ গুপ্তধন, যার খোঁজ আজও অজানা",
+   "headline": "ইতিহাসের আলোচিত চার অমূল্য গুপ্তধন যা আজও মেলেনি",
+   "category": "আন্তর্জাতিক",
+   "body": "আধুনিক প্রযুক্তির যুগেও বিশ্বের বেশ কিছু মূল্যবান সম্পদের রহস্য এখনো অমীমাংসিত রয়ে গেছে। ১৯৭১ সালের ২৪ নভেম্বর ডি বি কুপার নামের এক ব্যক্তি মার্কিন যুক্তরাষ্ট্রে একটি বিমান ছিনতাই করেন। যাত্রীদের মুক্তির বিনিময়ে তিনি দুই লাখ ডলার ও চারটি প্যারাসুট নিয়ে মাঝপথে লাফ দেন। চার দশকের বেশি সময় খোঁজাখুঁজির পর ২০১৬ সালে তদন্ত বন্ধ করে সংশ্লিষ্ট কর্তৃপক্ষ, তবে তাঁর বা ছিনতাই হওয়া অর্থের সিংহভাগের কোনো হদিস মেলেনি।\n\nঅন্যদিকে ১৬৪১ সালে ইংল্যান্ডের কর্নওয়াল উপকূলের কাছে বিপুল সোনা ও রুপাসহ ডুবে যায় ‘দ্য মার্চেন্ট রয়্যাল’ নামের একটি জাহাজ। ক্যাডিজ থেকে ফ্ল্যান্ডার্সে যাওয়ার পথে ডুবে যাওয়া এই জাহাজের প্রায় ৩০ কোটি পাউন্ড মূল্যের সম্পদ চার শ বছরেও আবিষ্কৃত হয়নি। এছাড়া ১৯০৭ সালে আয়ারল্যান্ডের সুরক্ষিত ডাবলিন ক্যাসেল থেকে কোনো ধরনের ভাঙচুর ছাড়াই চুরি হয়ে যায় রাজকীয় রত্নভান্ডার ‘আইরিশ ক্রাউন জুয়েলস’, যার রহস্য আজও অমীমাংসিত।\n\nডিজিটাল যুগে এসে তেমনই এক ঘটনা ঘটে ওয়েলসের নিউপোর্টে। সেখানকার বাসিন্দা জেমস হাওয়েলস ২০১৩ সালে ভুলবশত একটি হার্ড ড্রাইভ আবর্জনার স্তূপে ফেলে দেন, যাতে আট হাজারের বেশি বিটকয়েন জমা ছিল। বর্তমান মূল্যে সাড়ে ৩৫ কোটি ডলারেরও বেশি দামি সেই ডিজিটাল মুদ্রা এখন বিশাল এক ল্যান্ডফিলের নিচে হারিয়ে গেছে।",
+   "intro": "সাগরের অতল থেকে ল্যান্ডফিলের স্তূপ—কোটি কোটি টাকার সম্পদ হারিয়ে গেছে চিরতরে। আধুনিক বিজ্ঞানের যুগেও যেসব অমূল্য গুপ্তধনের সন্ধান এখনো মেলেনি, সেগুলোর বিস্তারিত পড়তে প্রথম কমেন্ট দেখুন।",
+   "hashtags": [
+    "#LostTreasureBaseValuableItemHistoryMysteriesDBCooperGoldMineHiddenWealthForgottenTreasuresDiscoverSecretsPastTreasuresOceanDeepLandfillFortuneDigitalCurrencyWealthSearchExplorationArtifactsLostShipJewelsDBCooperIncidentHistoricalRiddleUnsolvedPuzzlesForgottenHistoryWealthyLostRelicsUndergroundMysteryLostCoinsRareFindsSecretStashHiddenGoldRansomMoney"
+   ],
+   "image_url": "https://media.prothomalo.com/prothomalo-bangla/2026-12-29/urwxob7o/zLBvbVLV4vKFLuYk94FM2U-1600-80.png.png",
+   "caption": "সাগরের অতল থেকে ল্যান্ডফিলের স্তূপ—কোটি কোটি টাকার সম্পদ হারিয়ে গেছে চিরতরে। আধুনিক বিজ্ঞানের যুগেও যেসব অমূল্য গুপ্তধনের সন্ধান এখনো মেলেনি, সেগুলোর বিস্তারিত পড়তে প্রথম কমেন্ট দেখুন।\n\n📅 বৃহস্পতিবার, ৩১ ডিসেম্বর ২০২৬\n\nবিস্তারিত নিউজ কমেন্টে 👇\n\n#LostTreasureBaseValuableItemHistoryMysteriesDBCooperGoldMineHiddenWealthForgottenTreasuresDiscoverSecretsPastTreasuresOceanDeepLandfillFortuneDigitalCurrencyWealthSearchExplorationArtifactsLostShipJewelsDBCooperIncidentHistoricalRiddleUnsolvedPuzzlesForgottenHistoryWealthyLostRelicsUndergroundMysteryLostCoinsRareFindsSecretStashHiddenGoldRansomMoney #BograKothon #Bogura #BangladeshNews",
+   "photo_file_id": "AgACAgUAAxkDAAIGfms1tD_merJqG6i_HsprXbst1kdzAAJ_FWsbV_axVVBZy9oI13ThAQADAgADeQADPQQ",
+   "tg_msgs": [
+    1662,
+    1663
+   ]
   }
  },
  "msg_map": {
@@ -4905,10 +4965,14 @@
   "1656": "484",
   "1657": "484",
   "1658": "485",
-  "1659": "485"
+  "1659": "485",
+  "1660": "486",
+  "1661": "486",
+  "1662": "487",
+  "1663": "487"
  },
  "daily": {
   "date": "2026-12-31",
-  "count": 8
+  "count": 10
  }
 }
