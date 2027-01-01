@@ -1,5 +1,5 @@
 {
- "update_offset": 167819991,
+ "update_offset": 167820002,
  "next_id": 498,
  "last_fetch": "2027-01-01T01:41:02Z",
  "seen": [
@@ -4633,9 +4633,9 @@
   },
   "488": {
    "id": 488,
-   "status": "pending",
+   "status": "posted",
    "created": "2027-01-01T01:00:54Z",
-   "updated": "2027-01-01T01:00:54Z",
+   "updated": "2027-01-01T06:00:39Z",
    "source": "ঢাকা পোস্ট",
    "link": "https://www.dhakapost.com/country/509571",
    "orig_title": "সেন্টমার্টিনে ডুবন্ত ফিশিং বোট থেকে ৬ জেলেকে উদ্ধার",
@@ -4656,13 +4656,15 @@
    "tg_msgs": [
     1665,
     1666
-   ]
+   ],
+   "fb_post_id": "987418104453641_122135292171258652",
+   "fb_photo_id": "122135292147258652"
   },
   "489": {
    "id": 489,
-   "status": "pending",
+   "status": "posted",
    "created": "2027-01-01T01:01:39Z",
-   "updated": "2027-01-01T01:01:39Z",
+   "updated": "2027-01-01T06:00:29Z",
    "source": "ঢাকা পোস্ট",
    "link": "https://www.dhakapost.com/country/509570",
    "orig_title": "গোপালগঞ্জ থেকে ফেরার পথে আ. লীগের ১১ নেতাকর্মী আটক",
@@ -4683,13 +4685,15 @@
    "tg_msgs": [
     1667,
     1668
-   ]
+   ],
+   "fb_post_id": "987418104453641_122135292039258652",
+   "fb_photo_id": "122135292015258652"
   },
   "490": {
    "id": 490,
-   "status": "pending",
+   "status": "posted",
    "created": "2027-01-01T01:11:08Z",
-   "updated": "2027-01-01T01:11:08Z",
+   "updated": "2027-01-01T06:00:19Z",
    "source": "প্রথম আলো",
    "link": "https://www.prothomalo.com/business/analysis/1cx31eflw0",
    "orig_title": "সামঞ্জস্যপূর্ণ এভিয়েশন নীতিমালা চাই: আবদুল্লাহ আল মামুন",
@@ -4711,13 +4715,15 @@
    "tg_msgs": [
     1669,
     1670
-   ]
+   ],
+   "fb_post_id": "987418104453641_122135291889258652",
+   "fb_photo_id": "122135291865258652"
   },
   "491": {
    "id": 491,
-   "status": "pending",
+   "status": "posted",
    "created": "2027-01-01T01:13:11Z",
-   "updated": "2027-01-01T01:13:11Z",
+   "updated": "2027-01-01T06:00:09Z",
    "source": "প্রথম আলো",
    "link": "https://www.prothomalo.com/sports/qb6fl9lig5",
    "orig_title": "আজ টিভিতে যা দেখবেন (১ জানুয়ারি ২০২৭)",
@@ -4739,13 +4745,15 @@
    "tg_msgs": [
     1671,
     1672
-   ]
+   ],
+   "fb_post_id": "987418104453641_122135291799258652",
+   "fb_photo_id": "122135291763258652"
   },
   "492": {
    "id": 492,
-   "status": "pending",
+   "status": "posted",
    "created": "2027-01-01T01:21:17Z",
-   "updated": "2027-01-01T01:21:17Z",
+   "updated": "2027-01-01T05:59:58Z",
    "source": "ঢাকা পোস্ট",
    "link": "https://www.dhakapost.com/country/509573",
    "orig_title": "পল্লীকবি জসীমউদ্দীনের ১২৪তম জন্মবার্ষিকী আজ, ফরিদপুরে নানা আয়োজন",
@@ -4766,13 +4774,15 @@
    "tg_msgs": [
     1673,
     1674
-   ]
+   ],
+   "fb_post_id": "987418104453641_122135291661258652",
+   "fb_photo_id": "122135291637258652"
   },
   "493": {
    "id": 493,
-   "status": "pending",
+   "status": "posted",
    "created": "2027-01-01T01:26:02Z",
-   "updated": "2027-01-01T01:26:02Z",
+   "updated": "2027-01-01T05:59:49Z",
    "source": "প্রথম আলো",
    "link": "https://www.haal.fashion/lifestyle/well-being/20f0sb68fb",
    "orig_title": "ঘুম: সুস্থ জীবনের নীরব চাবিকাঠি",
@@ -4793,13 +4803,15 @@
    "tg_msgs": [
     1675,
     1676
-   ]
+   ],
+   "fb_post_id": "987418104453641_122135291511258652",
+   "fb_photo_id": "122135291481258652"
   },
   "494": {
    "id": 494,
-   "status": "pending",
+   "status": "posted",
    "created": "2027-01-01T01:31:41Z",
-   "updated": "2027-01-01T01:31:41Z",
+   "updated": "2027-01-01T05:59:38Z",
    "source": "প্রথম আলো",
    "link": "https://www.prothomalo.com/business/analysis/c7vnsvx341",
    "orig_title": "জ্বালানি সমস্যা সমাধানে পথনকশা দরকার: একে আজাদ",
@@ -4820,13 +4832,15 @@
    "tg_msgs": [
     1677,
     1678
-   ]
+   ],
+   "fb_post_id": "987418104453641_122135291301258652",
+   "fb_photo_id": "122135291271258652"
   },
   "495": {
    "id": 495,
-   "status": "pending",
+   "status": "posted",
    "created": "2027-01-01T01:35:01Z",
-   "updated": "2027-01-01T01:35:01Z",
+   "updated": "2027-01-01T05:59:29Z",
    "source": "প্রথম আলো",
    "link": "https://www.prothomalo.com/entertainment/aibi9nxfky",
    "orig_title": "জেমস–প্রীতমের গান, ছুটির দিনে কে কোথায়",
@@ -4847,13 +4861,15 @@
    "tg_msgs": [
     1679,
     1680
-   ]
+   ],
+   "fb_post_id": "987418104453641_122135291139258652",
+   "fb_photo_id": "122135291115258652"
   },
   "496": {
    "id": 496,
-   "status": "pending",
+   "status": "posted",
    "created": "2027-01-01T01:41:54Z",
-   "updated": "2027-01-01T01:41:54Z",
+   "updated": "2027-01-01T05:59:19Z",
    "source": "প্রথম আলো",
    "link": "https://www.prothomalo.com/bangladesh/a82om00iy5",
    "orig_title": "প্রত্যাশা পূরণ ও ভবিষ্যতের ভিত্তি গড়ার বছর হোক ২০২৭",
@@ -4874,13 +4890,15 @@
    "tg_msgs": [
     1681,
     1682
-   ]
+   ],
+   "fb_post_id": "987418104453641_122135290995258652",
+   "fb_photo_id": "122135290971258652"
   },
   "497": {
    "id": 497,
-   "status": "pending",
+   "status": "posted",
    "created": "2027-01-01T01:45:22Z",
-   "updated": "2027-01-01T01:45:22Z",
+   "updated": "2027-01-01T05:59:10Z",
    "source": "প্রথম আলো",
    "link": "https://www.prothomalo.com/business/economics/utwk0x1f9c",
    "orig_title": "নতুন বছরে চমক হবে বাংলাদেশে তৈরি বৈদ্যুতিক গাড়ি",
@@ -4902,7 +4920,9 @@
    "tg_msgs": [
     1683,
     1684
-   ]
+   ],
+   "fb_post_id": "987418104453641_122135290905258652",
+   "fb_photo_id": "122135290881258652"
   }
  },
  "msg_map": {
