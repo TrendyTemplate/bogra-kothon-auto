@@ -1,5 +1,5 @@
 {
- "update_offset": 167820002,
+ "update_offset": 167820008,
  "next_id": 508,
  "last_fetch": "2027-01-02T01:40:37Z",
  "seen": [
@@ -4845,9 +4845,9 @@
   },
   "503": {
    "id": 503,
-   "status": "pending",
+   "status": "posted",
    "created": "2027-01-02T01:24:30Z",
-   "updated": "2027-01-02T01:24:30Z",
+   "updated": "2027-01-02T07:01:06Z",
    "source": "ঢাকা পোস্ট",
    "link": "https://www.dhakapost.com/international/509747",
    "orig_title": "ইরানজুড়ে যুক্তরাষ্ট্র-ইসরায়েলের যৌথ হামলা",
@@ -4868,13 +4868,15 @@
    "tg_msgs": [
     1715,
     1716
-   ]
+   ],
+   "fb_post_id": "987418104453641_122135361873258652",
+   "fb_photo_id": "122135361843258652"
   },
   "504": {
    "id": 504,
-   "status": "pending",
+   "status": "posted",
    "created": "2027-01-02T01:31:49Z",
-   "updated": "2027-01-02T01:31:49Z",
+   "updated": "2027-01-02T06:59:55Z",
    "source": "ঢাকা পোস্ট",
    "link": "https://www.dhakapost.com/international/509746",
    "orig_title": "ইরানের দ্বিতীয় জনবহুল শহর মাশহাদে বিকট বিস্ফোরণ",
@@ -4896,13 +4898,15 @@
    "tg_msgs": [
     1717,
     1718
-   ]
+   ],
+   "fb_post_id": "987418104453641_122135361465258652",
+   "fb_photo_id": "122135361435258652"
   },
   "505": {
    "id": 505,
-   "status": "pending",
+   "status": "posted",
    "created": "2027-01-02T01:32:47Z",
-   "updated": "2027-01-02T01:32:47Z",
+   "updated": "2027-01-02T06:59:44Z",
    "source": "ঢাকা পোস্ট",
    "link": "https://www.dhakapost.com/international/509745",
    "orig_title": "ইরানে নতুন করে হামলার সিদ্ধান্ত ট্রাম্পের",
@@ -4919,13 +4923,15 @@
    "tg_msgs": [
     1719,
     1720
-   ]
+   ],
+   "fb_post_id": "987418104453641_122135361357258652",
+   "fb_photo_id": "122135361333258652"
   },
   "506": {
    "id": 506,
-   "status": "pending",
+   "status": "posted",
    "created": "2027-01-02T01:42:40Z",
-   "updated": "2027-01-02T01:42:40Z",
+   "updated": "2027-01-02T06:59:27Z",
    "source": "ঢাকা পোস্ট",
    "link": "https://www.dhakapost.com/country/509744",
    "orig_title": "নিজের জন্মদিনের দিনই মৃত্যু হলো রাইসুলের",
@@ -4946,13 +4952,15 @@
    "tg_msgs": [
     1721,
     1722
-   ]
+   ],
+   "fb_post_id": "987418104453641_122135361189258652",
+   "fb_photo_id": "122135361165258652"
   },
   "507": {
    "id": 507,
-   "status": "pending",
+   "status": "posted",
    "created": "2027-01-02T01:43:36Z",
-   "updated": "2027-01-02T01:43:36Z",
+   "updated": "2027-01-02T06:59:19Z",
    "source": "ঢাকা পোস্ট",
    "link": "https://www.dhakapost.com/sports/509760",
    "orig_title": "পাকিস্তানের নতুন কোচ অ্যালেক্স রস",
@@ -4973,7 +4981,9 @@
    "tg_msgs": [
     1723,
     1724
-   ]
+   ],
+   "fb_post_id": "987418104453641_122135361105258652",
+   "fb_photo_id": "122135361081258652"
   }
  },
  "msg_map": {
